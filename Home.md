@@ -4,5 +4,5 @@ Design references:
 - [Missing Data Functionality in NumPy](https://docs.scipy.org/doc/numpy-1.10.4/neps/missing-data.html) enhancement proposal (2011)
 - [Pandas 2 Missing data consistency](https://pandas-dev.github.io/pandas2/internal-architecture.html#missing-data-consistency) design document
 - [Missing Values](https://support.sas.com/documentation/cdl/en/lrcon/62955/HTML/default/viewer.htm#a001292604.htm) in the SAS manual
-- Missing Values in [Stata](https://stats.idre.ucla.edu/stata/modules/missing-values/), [SAS](https://stats.idre.ucla.edu/sas/modules/missing-data-in-sas/) and [SPSS](https://stats.idre.ucla.edu/spss/modules/missing-data/) on UCLA's IDRE website
+- Missing Values in [R](https://stats.idre.ucla.edu/r/faq/how-does-r-handle-missing-values/), [Stata](https://stats.idre.ucla.edu/stata/modules/missing-values/), [SAS](https://stats.idre.ucla.edu/sas/modules/missing-data-in-sas/) and [SPSS](https://stats.idre.ucla.edu/spss/modules/missing-data/) on UCLA's IDRE website
 - [Types of missing values (NullFlavor)](https://www.hl7.org/fhir/v3/NullFlavor/cs.html) in the Health Level 7 v3 standard.
