@@ -4,5 +4,6 @@ Design references:
 - [Working with missing data](http://pandas.pydata.org/pandas-docs/stable/missing_data.html) in the Pandas manual
 - [Pandas 2 Missing data consistency](https://pandas-dev.github.io/pandas2/internal-architecture.html#missing-data-consistency) design document
 - [Missing Values](https://support.sas.com/documentation/cdl/en/lrcon/62955/HTML/default/viewer.htm#a001292604.htm) in the SAS manual
+- [Missing Values](http://www.eviews.com/help/helpintro.html#page/content%2Fworkdata-Numeric_Expressions.html%23ww160721) in the EViews manual
 - Missing Values in [R](https://stats.idre.ucla.edu/r/faq/how-does-r-handle-missing-values/), [Stata](https://stats.idre.ucla.edu/stata/modules/missing-values/), [SAS](https://stats.idre.ucla.edu/sas/modules/missing-data-in-sas/) and [SPSS](https://stats.idre.ucla.edu/spss/modules/missing-data/) on UCLA's IDRE website
 - [Types of missing values (NullFlavor)](https://www.hl7.org/fhir/v3/NullFlavor/cs.html) in the Health Level 7 v3 standard.
