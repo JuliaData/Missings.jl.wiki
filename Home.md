@@ -6,5 +6,5 @@ Design references:
 - [Missing Values](https://support.sas.com/documentation/cdl/en/lrcon/62955/HTML/default/viewer.htm#a001292604.htm) in the SAS manual
 - [Missing Values](http://www.eviews.com/help/helpintro.html#page/content%2Fworkdata-Numeric_Expressions.html%23ww160721) in the EViews manual
 - Missing Values in [R](https://stats.idre.ucla.edu/r/faq/how-does-r-handle-missing-values/), [Stata](https://stats.idre.ucla.edu/stata/modules/missing-values/), [SAS](https://stats.idre.ucla.edu/sas/modules/missing-data-in-sas/) and [SPSS](https://stats.idre.ucla.edu/spss/modules/missing-data/) on UCLA's IDRE website
-- [Types of missing values (NullFlavor)](https://www.hl7.org/fhir/v3/NullFlavor/cs.html) in the Health Level 7 v3 standard.
+- [Types of missing values (NullFlavor)](http://www.hl7.org/fhir/v3/NullFlavor/cs.html) in the Health Level 7 v3 standard.
 - ["Handling of missing values in statistical software packages for Windows" ](https://epub.ub.uni-muenchen.de/1559/1/paper_170.pdf), a survey from 1999
