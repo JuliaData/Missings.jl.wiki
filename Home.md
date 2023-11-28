@@ -1,6 +1,6 @@
 Design references:
 - [SQL NULL on Wikipedia](https://en.wikipedia.org/wiki/Null_(SQL))
-- [Missing Data Functionality in NumPy](https://docs.scipy.org/doc/numpy-1.10.4/neps/missing-data.html) enhancement proposal, [summary of discussions](http://www.numpy.org/NA-overview.html) and [wiki page](https://github.com/njsmith/numpy/wiki/NA-discussion-status) (2011-2012)
+- [Missing Data Functionality in NumPy](https://docs.scipy.org/doc/numpy-1.10.4/neps/missing-data.html) enhancement proposal, [summary of discussions](https://numpy.org/neps/nep-0026-missing-data-summary.html#the-debate) and [wiki page](https://github.com/njsmith/numpy/wiki/NA-discussion-status) (2011-2012)
 - [Working with missing data](http://pandas.pydata.org/pandas-docs/stable/missing_data.html) in the Pandas manual
 - [Pandas 2 Missing data consistency](https://pandas-dev.github.io/pandas2/internal-architecture.html#missing-data-consistency) design document
 - [Missing Values](https://support.sas.com/documentation/cdl/en/lrcon/62955/HTML/default/viewer.htm#a001292604.htm) in the SAS manual
